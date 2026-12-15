@@ -15,8 +15,8 @@ android {
         applicationId = "com.gamepadman"
         minSdk = 28
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.3.1"
+        versionCode = 6
+        versionName = "1.3.2"
         // Conscrypt ships native code; phones only (keeps the APK small).
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
